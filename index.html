@@ -1,101 +1,342 @@
-<!-- Skills Section -->
-<section id="skills" class="section">
 
-    <p class="eyebrow">WHAT I WORK WITH</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <h2>Technical <span>Skills</span></h2>
+    <meta name="description" content="Shubham Yadav's Data Engineering portfolio showcasing Python, SQL, ETL pipelines, AWS, Azure, Snowflake, Databricks, Apache Spark and analytics projects.">
 
-    <div class="skills-container">
+    <title>Shubham Yadav | Data Engineer</title>
 
-        <div class="skill-category">
-            <h3>Programming Languages</h3>
-            <div class="skill-list">
-                <span>Python</span>
-                <span>SQL</span>
-                <span>C++</span>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">SY<span>.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="https://www.linkedin.com/in/shubham-yadav-550904443/"
+           class="nav-button"
+           target="_blank"
+           rel="noopener noreferrer">
+            Let's Connect ↗
+        </a>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+                <p class="eyebrow">HELLO, I'M</p>
+
+                <h1>Shubham <span>Yadav</span></h1>
+
+                <h2>Entry-Level Data Engineer</h2>
+
+                <p class="hero-description">
+                    I enjoy building data pipelines, working with
+                    different data technologies, and turning raw
+                    data into meaningful insights.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="primary-button">
+                        Explore My Projects
+                    </a>
+
+                    <a href="#contact" class="secondary-button">
+                        Contact Me
+                    </a>
+                </div>
+
+                <div class="hero-links">
+                    <a href="https://github.com/shubhamyadav-data"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/shubham-yadav-550904443/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+
+                    <span>Mumbai, India</span>
+                </div>
             </div>
-        </div>
 
-        <div class="skill-category">
-            <h3>Data Engineering</h3>
-            <div class="skill-list">
-                <span>ETL / ELT</span>
-                <span>Data Pipelines</span>
-                <span>Medallion Architecture</span>
-                <span>Bronze / Silver / Gold</span>
-                <span>Data Validation</span>
-                <span>Pandera</span>
-                <span>Apache Spark</span>
+            <div class="hero-visual">
+                <div class="code-card">
+
+                    <div class="code-header">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <p>data_engineer.py</p>
+                    </div>
+
+                    <pre><code><span class="code-purple">class</span> <span class="code-yellow">DataEngineer</span>:
+
+    skills = [
+        <span class="code-green">"Python"</span>,
+        <span class="code-green">"SQL"</span>,
+        <span class="code-green">"ETL / ELT"</span>,
+        <span class="code-green">"Snowflake"</span>,
+        <span class="code-green">"AWS"</span>,
+        <span class="code-green">"Databricks"</span>,
+        <span class="code-green">"Microsoft Fabric"</span>
+    ]
+
+    <span class="code-purple">def</span> <span class="code-blue">build</span>(self):
+        <span class="code-purple">return</span> <span class="code-green">"Reliable Data Pipelines"</span></code></pre>
+
+                </div>
             </div>
-        </div>
 
-        <div class="skill-category">
-            <h3>Data Processing & File Formats</h3>
-            <div class="skill-list">
-                <span>Pandas</span>
-                <span>PyArrow</span>
-                <span>Parquet</span>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+
+            <p class="eyebrow">GET TO KNOW ME</p>
+
+            <h2>About <span>Me</span></h2>
+
+            <div class="about-content">
+
+                <p>
+                    I'm an aspiring Data Engineer from Mumbai who
+                    enjoys learning by building things. I like
+                    working with data, understanding how systems
+                    work behind the scenes, and finding ways to
+                    turn raw data into something useful.
+                </p>
+
+                <p>
+                    I've worked on hands-on projects involving
+                    Python, SQL, ETL/ELT pipelines, data validation,
+                    data processing, data warehousing, and business
+                    intelligence. I've used tools and technologies
+                    such as Pandas, Pandera, Parquet, PyArrow,
+                    PostgreSQL, SQLite, Snowflake, Databricks,
+                    AWS, and Microsoft Fabric.
+                </p>
+
+                <p>
+                    I'm someone who enjoys experimenting with new
+                    tools, solving problems, and continuously
+                    improving my skills. I'm currently expanding
+                    my knowledge of cloud platforms, big data,
+                    streaming, and workflow orchestration.
+                    I'm looking for an opportunity where I can
+                    learn from experienced people and contribute
+                    to real-world projects.
+                </p>
+
             </div>
-        </div>
 
-        <div class="skill-category">
-            <h3>Databases & Data Warehousing</h3>
-            <div class="skill-list">
-                <span>PostgreSQL</span>
-                <span>SQLite</span>
-                <span>Supabase</span>
-                <span>Snowflake</span>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+
+            <p class="eyebrow">WHAT I WORK WITH</p>
+
+            <h2>Technical <span>Skills</span></h2>
+
+            <div class="skills-container">
+
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+
+                    <div class="skill-list">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>C++</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Data Engineering</h3>
+
+                    <div class="skill-list">
+                        <span>ETL / ELT</span>
+                        <span>Data Pipelines</span>
+                        <span>Medallion Architecture</span>
+                        <span>Bronze / Silver / Gold</span>
+                        <span>Data Validation</span>
+                        <span>Pandera</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Data Processing & Storage</h3>
+
+                    <div class="skill-list">
+                        <span>Pandas</span>
+                        <span>Parquet</span>
+                        <span>PyArrow</span>
+                        <span>PostgreSQL</span>
+                        <span>SQLite</span>
+                        <span>Supabase</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Cloud & Data Platforms</h3>
+
+                    <div class="skill-list">
+                        <span>AWS</span>
+                        <span>Snowflake</span>
+                        <span>Databricks</span>
+                        <span>Microsoft Fabric</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Business Intelligence & Analytics</h3>
+
+                    <div class="skill-list">
+                        <span>Power BI</span>
+                        <span>Streamlit</span>
+                        <span>Plotly</span>
+                        <span>Data Visualization</span>
+                        <span>SQL Analytics</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Development Tools</h3>
+
+                    <div class="skill-list">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>VS Code</span>
+                    </div>
+                </div>
+
+                <div class="skill-category learning-category">
+                    <h3>Currently Learning</h3>
+
+                    <div class="skill-list">
+                        <span>Microsoft Azure</span>
+                        <span>Apache Spark</span>
+                        <span>Apache Kafka</span>
+                        <span>Apache Airflow</span>
+                        <span>DAGs</span>
+                        <span>Workflow Orchestration</span>
+                        <span>Data Streaming</span>
+                    </div>
+                </div>
+
             </div>
-        </div>
 
-        <div class="skill-category">
-            <h3>Cloud & Data Platforms</h3>
-            <div class="skill-list">
-                <span>AWS</span>
-                <span>Microsoft Azure</span>
-                <span>Databricks</span>
-                <span>Microsoft Fabric</span>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+
+            <p class="eyebrow">WHAT I'VE BUILT</p>
+
+            <h2>Featured <span>Projects</span></h2>
+
+            <p>
+                A collection of hands-on projects where I've applied
+                my learning to build data engineering, analytics,
+                and application solutions.
+            </p>
+
+            <div id="project-list" class="project-grid"></div>
+
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section">
+
+            <p class="eyebrow">LEARNING & DEVELOPMENT</p>
+
+            <h2>Certifications & <span>Credentials</span></h2>
+
+            <div class="cert-list">
+
+                <div class="cert-card">
+                    <h3>AWS Academy</h3>
+                    <p>Graduate – Cloud Architecting</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3>Snowflake</h3>
+                    <p>Data Engineering Workshop – Badge 5</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3>Databricks</h3>
+                    <p>Lakehouse Fundamentals</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3>Microsoft</h3>
+                    <p>Microsoft Fabric Achievement</p>
+                </div>
+
             </div>
-        </div>
 
-        <div class="skill-category">
-            <h3>Business Intelligence & Analytics</h3>
-            <div class="skill-list">
-                <span>Power BI</span>
-                <span>Streamlit</span>
-                <span>Plotly</span>
-                <span>Data Visualization</span>
-                <span>SQL Analytics</span>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+
+            <p class="eyebrow">LET'S CONNECT</p>
+
+            <h2>Let's Build Something <span>Meaningful</span></h2>
+
+            <p>
+                I'm open to entry-level opportunities in Data
+                Engineering and Data Analytics. If you have an
+                opportunity or just want to connect, feel free
+                to reach out.
+            </p>
+
+            <div class="contact-email">
+                <span>Email me at</span>
+
+                <a href="mailto:yadavshubham.data@gmail.com">
+                    yadavshubham.data@gmail.com
+                </a>
             </div>
-        </div>
 
-        <div class="skill-category">
-            <h3>Streaming & Workflow Orchestration</h3>
-            <div class="skill-list">
-                <span>Apache Kafka</span>
-                <span>Apache Airflow</span>
-                <span>DAGs</span>
-                <span>Workflow Orchestration</span>
-                <span>Pipeline Scheduling</span>
-            </div>
-        </div>
+            <a href="mailto:yadavshubham.data@gmail.com"
+               class="primary-button">
+                Send Me an Email
+            </a>
 
-        <div class="skill-category">
-            <h3>Development Tools</h3>
-            <div class="skill-list">
-                <span>Git</span>
-                <span>GitHub</span>
-                <span>VS Code</span>
-            </div>
-        </div>
+        </section>
 
-    </div>
+    </main>
 
-    <p class="skills-note">
-        <small>
-            Apache Spark, Apache Kafka, Apache Airflow, and Azure are
-            areas of ongoing learning and hands-on practice.
-        </small>
-    </p>
+    <!-- Footer -->
+    <footer>
+        <p>
+            © <span id="year"></span> Shubham Yadav.
+            Built with HTML, CSS & JavaScript.
+        </p>
+    </footer>
 
-</section>
+</body>
+</html>
